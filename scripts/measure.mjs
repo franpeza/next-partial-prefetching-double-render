@@ -97,10 +97,10 @@ for (const [name, request] of Object.entries(requests)) {
   rows.push({
     response: name,
     status,
-    bytes: body.length,
-    'product list copies': copies,
-    'embeds p': embedsRuntimePrefetch,
-    'req/s': Math.round(rps),
+    'size (bytes)': body.length,
+    'copies of the product list': copies,
+    'includes second render (p)': embedsRuntimePrefetch,
+    'requests/s': Math.round(rps),
     failed,
   })
 }
